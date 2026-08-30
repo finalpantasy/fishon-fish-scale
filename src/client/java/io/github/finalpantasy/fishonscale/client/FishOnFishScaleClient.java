@@ -1,0 +1,15 @@
+package io.github.finalpantasy.fishonscale.client;
+
+import net.fabricmc.api.ClientModInitializer;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+public final class FishOnFishScaleClient implements ClientModInitializer {
+    public static final String MOD_ID = "fishon-fish-scale";
+    public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+
+    @Override
+    public void onInitializeClient() {
+        LOGGER.info("FishOn Fish Scale enabled: 342 calibrated fish profiles, caught length at 1 block = 1 meter, GUI normalized");
+    }
+}

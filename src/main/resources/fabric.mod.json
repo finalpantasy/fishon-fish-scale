@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "fishon-fish-scale",
+  "version": "${version}",
+  "name": "FishOn Fish Scale",
+  "description": "Client-only, size-aware presentation for FishOn fish items while preserving full-size GUI icons.",
+  "authors": ["finalpantasy"],
+  "contact": {
+    "homepage": "https://github.com/finalpantasy/fishon-fish-scale",
+    "sources": "https://github.com/finalpantasy/fishon-fish-scale",
+    "issues": "https://github.com/finalpantasy/fishon-fish-scale/issues"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["io.github.finalpantasy.fishonscale.client.FishOnFishScaleClient"]
+  },
+  "mixins": ["fishon-fish-scale.client.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": ">=0.141.6+1.21.11",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

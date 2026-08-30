@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "io.github.finalpantasy.fishonscale.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ItemModelResolverMixin",
+    "ItemStackRenderStateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

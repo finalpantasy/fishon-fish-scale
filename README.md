@@ -19,12 +19,15 @@ FishOn Fish Scale is not affiliated with or endorsed by FishOnMC, Mojang, or Mic
 Very large catches can occupy much of the screen in first person. That is intentional: the mod preserves
 the fish's physical length instead of applying an arbitrary display-size cap.
 
-## Complementary 128px fish textures
+## FishOn visual suite
 
-FishOn Fish Scale is designed to complement
-[FishOnMC Rustic Fantasy 128 — Fish Only](https://github.com/finalpantasy/fishonmc-rustic-fantasy-128).
-The resource pack improves fish artwork; this mod changes only client-side world-render size. Either
-project works independently, while using both provides the intended visual presentation.
+The three projects work independently and are designed to complement one another:
+
+- [Rustic Fantasy 128 — Fish Only](https://github.com/finalpantasy/fishonmc-rustic-fantasy-128)
+  replaces the fish artwork.
+- **FishOn Fish Scale** renders dropped catches at their recorded physical length.
+- [FishOn Standing Camera](https://github.com/finalpantasy/fishon-standing-camera)
+  keeps the first-person view upright while using Sneak for fishing tension.
 
 ## Requirements
 

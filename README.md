@@ -47,6 +47,15 @@ The mod is client-only. It should not be installed on a server.
 
 Remove the JAR and restart Minecraft to uninstall it. No world or item data is changed.
 
+## Update notifications
+
+After the first world or server join in each Minecraft launch, the mod makes one anonymous HTTPS request
+to GitHub for the latest stable FishOn Fish Scale release. If a newer version exists, it shows one
+clickable local chat message linking to that release. Failures stay out of chat.
+
+The request contains no Minecraft username, server address, world details, gameplay data, machine
+identifier, or telemetry. The mod never downloads or installs an update automatically.
+
 ## Rendering and measurement
 
 The mod compensates for Minecraft's built-in generated-item display transforms so the final nose-to-tail
@@ -68,7 +77,7 @@ meters. The authoritative custom item length always wins over lore and reference
 FishOn Fish Scale:
 
 - sends no packets;
-- makes no network requests;
+- makes only the disclosed once-per-launch GitHub update request;
 - collects no telemetry;
 - performs no clicks, key presses, movement, fishing, or automation;
 - changes no item, inventory, player, world, collision, or server state;

@@ -18,6 +18,9 @@ final class ModMetadataTest {
         }
 
         assertEquals("client", metadata.get("environment").getAsString());
+        assertEquals(
+                ">=0.141.6+1.21.11",
+                metadata.getAsJsonObject("depends").get("fabric-api").getAsString());
         assertTrue(metadata.getAsJsonArray("mixins").toString().contains("fishon-fish-scale.client.mixins.json"));
 
         JsonObject mixins;

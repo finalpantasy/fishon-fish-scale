@@ -1,5 +1,7 @@
 # FishOn Fish Scale
 
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/finalpantasy)
+
 An unofficial, client-only Fabric mod that displays caught FishOnMC fish at their recorded physical
 length in the Minecraft world while keeping inventory icons large and readable.
 
@@ -114,3 +116,7 @@ behavior.
 ## License
 
 FishOn Fish Scale is available under the [MIT License](LICENSE).
+
+## Support
+
+Free hobby project. If it helps you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/finalpantasy). Thank you!
